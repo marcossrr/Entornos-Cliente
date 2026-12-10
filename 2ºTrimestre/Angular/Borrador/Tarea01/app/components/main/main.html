@@ -1,0 +1,30 @@
+<body>
+    <main>
+        <menu>
+            <h2>Edificios</h2>
+            <ul (onload)="menuOnLoad">
+                <li><a href="https://cac.es/hemisferic/">Hemisferic</a></li>
+                <li><a href="https://cac.es/museu-de-les-ciencies/">Museu de les Ciencies</a></li>
+                <li><a href="https://cac.es/oceanografic/">Oceanografic</a></li>
+                <li><a href="https://cac.es/palau-de-les-arts/">Palau de les Arts</a></li>
+                <li><a href="https://cac.es/umbracle/">Umbracle</a></li>
+            </ul>
+        </menu>
+
+        <article (mouseover)="imgMouseOver($event)" (mouseout)="imgMouseOut($event)">
+            <div class="imagen">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg/330px-Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
+
+                <h1>La Ciudad de las Artes y las Ciencias</h1>
+            </div>
+
+            <p (mouseover)="onMouseOver($event)" (mouseout)="onMouseOut($event)"> 
+                Ubicada al final del viejo cauce del río Turia, la Ciudad de las Artes
+                y las Ciencias es un complejo arquitectónico, cultural y de entretenimiento
+                diseñado por Santiago Calatrava y Félix Candela, junto con los ingenieros
+                autores del diseño estructural de las cubiertas del L'Oceanografic
+                Alberto Domingo y Carlos Lázaro.
+            </p>
+        </article>
+    </main>
+</body>

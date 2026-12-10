@@ -1,0 +1,58 @@
+body {
+    background-color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 365px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    display: flex;
+    gap: 20px;
+}
+
+menu {
+    width: 90px;
+    padding: 0;
+    margin: 0;
+}
+
+menu h2 {
+    font-size: 14px;
+}
+
+menu ul {
+    padding-left: 17px;
+    list-style: none;
+    font-size: 10px;
+}
+
+article {
+    width: 225px;
+}
+
+.imagen {
+    position: relative;
+}
+
+.imagen img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.imagen h1 {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+}
+
+article p {
+    font-size: 9px;
+    margin-top: 5px;
+}
