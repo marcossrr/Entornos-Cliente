@@ -1,7 +1,8 @@
+import { NgClass, NgStyle } from '@angular/common';
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
+  imports: [NgStyle, NgClass],
   selector: 'app-main',
   styleUrl: './main.css',
   templateUrl: './main.html',
@@ -19,7 +20,9 @@ export class Main {
     { nombre: 'Tomate', imagen: 'https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/03/07/17098165627875.jpg' },
     { nombre: 'Berenjena', imagen: 'https://estaticos-cdn.prensaiberica.es/clip/7d08691e-b082-4540-ad4f-51dc14f8d23b_16-9-aspect-ratio_default_0.jpg' },
     { nombre: 'Cebolla', imagen: 'https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/10/02/morada-blanca-charlota-para-que-se-utiliza-cada-tipo-de-cebolla.jpeg' }
-  ];
+  ]; 
 
-  
+   function showModal(): void {
+    [ngClass]="{}"
+   }
 }

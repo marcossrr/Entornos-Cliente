@@ -10,7 +10,7 @@ import { Component } from '@angular/core';
 export class Header {
   public test: boolean = true;
 
-  public onClick(): void {
-    this.test = !this.test;
+  public onClick(valor: boolean): void {
+    this.test = valor;
   }
 }
